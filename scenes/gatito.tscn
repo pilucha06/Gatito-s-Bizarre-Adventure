@@ -91,7 +91,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk_abajo",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -123,18 +123,18 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s7rl4"]
-size = Vector2(42.75, 27.25)
+size = Vector2(18, 20.5)
 
 [node name="Gatito" type="CharacterBody2D" unique_id=1064303473]
 position = Vector2(523, 336)
 script = ExtResource("4_ftv3w")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1318797095]
-position = Vector2(-1, -34)
-scale = Vector2(2.09375, 2.0333333)
+position = Vector2(-5.0000267, -34.999996)
+scale = Vector2(1.2962489, 1.2187496)
 sprite_frames = SubResource("SpriteFrames_6hy1t")
-animation = &"walk_arriba"
+animation = &"walk_abajo"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1012982784]
-position = Vector2(-5.375, -29.625)
+position = Vector2(-8, -28.75)
 shape = SubResource("RectangleShape2D_s7rl4")
