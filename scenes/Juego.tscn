@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c1472s8kcxol3"]
+
+[ext_resource type="PackedScene" uid="uid://u48n6ykkoso7" path="res://scenes/gatito.tscn" id="1_5wx1s"]
+
+[node name="Juego" type="Node2D" unique_id=1683836692]
+
+[node name="CharacterBody2D" parent="." unique_id=1064303473 instance=ExtResource("1_5wx1s")]
+position = Vector2(3, 10)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1063981117]
+position = Vector2(6, -6)
+zoom = Vector2(2, 2)
