@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://f660h0uxiv3x"]
+
+[ext_resource type="Script" uid="uid://qe2l03sqexij" path="res://scripts/pueblo.gd" id="1_b7thx"]
+
+[node name="pueblo" type="Node2D" unique_id=338414792]
+script = ExtResource("1_b7thx")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1026483559]

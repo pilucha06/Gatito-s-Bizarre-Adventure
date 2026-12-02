@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://fw3d4y8yg0lc"]
+
+[ext_resource type="Script" uid="uid://bdxgnraf47jdu" path="res://scripts/puerta.gd" id="1_1b3uk"]
+
+[node name="Puerta" type="Node2D" unique_id=1327107932]
+script = ExtResource("1_1b3uk")
+escena_destino = null
+spawn_destino = null
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1072688358]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2009870009]
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=419955856]
