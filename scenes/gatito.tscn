@@ -131,7 +131,6 @@ script = ExtResource("4_ftv3w")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1318797095]
 position = Vector2(-5.0000267, -34.999996)
-scale = Vector2(1.2962489, 1.2187496)
 sprite_frames = SubResource("SpriteFrames_6hy1t")
 animation = &"walk_abajo"
 

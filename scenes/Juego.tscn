@@ -4,9 +4,12 @@
 
 [node name="Juego" type="Node2D" unique_id=1683836692]
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1189203379]
+position = Vector2(10, -3)
+scale = Vector2(5.7000003, 3.2799997)
+
 [node name="CharacterBody2D" parent="." unique_id=1064303473 instance=ExtResource("1_5wx1s")]
 position = Vector2(3, 10)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1063981117]
-position = Vector2(6, -6)
-zoom = Vector2(2, 2)
+position = Vector2(9, -5)
