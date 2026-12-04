@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bs0sgijpoyhbp"]
+
+[ext_resource type="Texture2D" uid="uid://hd642g627uak" path="res://assets/placeholders_gatito/placeholders/items/coca_zero.png" id="1_53oj3"]
+
+[node name="coca_zero" type="Area2D" unique_id=1871234491]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1701709762]
+texture = ExtResource("1_53oj3")

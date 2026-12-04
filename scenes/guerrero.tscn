@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://bjo7if6euqepv" path="res://assets/placeholders_gatito/placeholders/sprites/npc_guerrero.png" id="1_p45kx"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_g0d2b"]
+
 [node name="StaticBody2D" type="StaticBody2D" unique_id=1500186266]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1370241099]
@@ -10,3 +12,4 @@ texture = ExtResource("1_p45kx")
 [node name="Area2D" type="Area2D" parent="." unique_id=268065612]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1104208254]
+shape = SubResource("CircleShape2D_g0d2b")

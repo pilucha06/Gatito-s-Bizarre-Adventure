@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b1puojhfv3re2"]
+
+[ext_resource type="Texture2D" uid="uid://bgls32y6eai0c" path="res://assets/placeholders_gatito/placeholders/items/escudo.png" id="1_wpsri"]
+
+[node name="Area2D" type="Area2D" unique_id=832040680]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=962129867]
+texture = ExtResource("1_wpsri")
