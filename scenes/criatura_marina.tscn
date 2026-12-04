@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cp6myd6btlnk1"]
+
+[ext_resource type="Texture2D" uid="uid://vgg0wfk6poxn" path="res://assets/placeholders_gatito/placeholders/sprites/npc_criatura_marina.png" id="1_npq6i"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1190965577]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=240039751]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=118503177]
+texture = ExtResource("1_npq6i")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2013720821]

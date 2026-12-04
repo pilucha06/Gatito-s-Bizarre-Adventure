@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://fw3d4y8yg0lc"]
 
 [ext_resource type="Script" uid="uid://bdxgnraf47jdu" path="res://scripts/puerta.gd" id="1_1b3uk"]
+[ext_resource type="Texture2D" uid="uid://sl1v0f3ouxgs" path="res://assets/placeholders_gatito/placeholders/sprites/puerta.png" id="2_204ua"]
+[ext_resource type="Texture2D" uid="uid://brsl532pcokul" path="res://assets/placeholders_gatito/placeholders/sprites/zona_salida.png" id="3_3sl7q"]
 
 [node name="Puerta" type="Node2D" unique_id=1327107932]
 script = ExtResource("1_1b3uk")
@@ -10,3 +12,10 @@ script = ExtResource("1_1b3uk")
 [node name="Area2D" type="Area2D" parent="." unique_id=2009870009]
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=419955856]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=653267666]
+texture = ExtResource("2_204ua")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1398438720]
+position = Vector2(40, 1)
+texture = ExtResource("3_3sl7q")
