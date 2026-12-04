@@ -1,4 +1,4 @@
-extends Area2D
+extends Node2D
 
 @export var escena_destino: String
 @export var spawn_destino: String

@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://f660h0uxiv3x"]
 
 [ext_resource type="Script" uid="uid://qe2l03sqexij" path="res://scripts/pueblo.gd" id="1_b7thx"]
+[ext_resource type="Texture2D" uid="uid://d3ebdxtmgwpui" path="res://assets/placeholders_gatito/placeholders/fondos/fondo_pueblo.png" id="2_xwpn8"]
 
 [node name="pueblo" type="Node2D" unique_id=338414792]
 script = ExtResource("1_b7thx")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1026483559]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1291283771]
+position = Vector2(165, 92)
+texture = ExtResource("2_xwpn8")

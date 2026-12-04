@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c631vx1hjuriw"]
+
+[ext_resource type="Texture2D" uid="uid://hiiy5qka6lhp" path="res://assets/placeholders_gatito/placeholders/fondos/fondo_jefe.png" id="1_gagl1"]
+
+[node name="final_boss" type="Node2D" unique_id=1840255630]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2020817435]
+position = Vector2(161, 92)
+texture = ExtResource("1_gagl1")

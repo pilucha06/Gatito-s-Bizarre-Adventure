@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bmvg4ijhipscr"]
+
+[ext_resource type="Texture2D" uid="uid://ca5l6e8k1g710" path="res://assets/placeholders_gatito/placeholders/fondos/fondo_casa_abandonada.png" id="1_febw3"]
+
+[node name="casa_abandonada" type="Node2D" unique_id=1345579965]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2037940598]
+position = Vector2(162, 92)
+texture = ExtResource("1_febw3")
