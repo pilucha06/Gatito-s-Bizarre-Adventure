@@ -1,12 +1,8 @@
 [gd_scene format=3 uid="uid://c1472s8kcxol3"]
 
 [ext_resource type="PackedScene" uid="uid://u48n6ykkoso7" path="res://scenes/gatito.tscn" id="1_5wx1s"]
-[ext_resource type="PackedScene" uid="uid://do2a21alyijiw" path="res://scenes/afueras.tscn" id="1_p6t76"]
 
 [node name="Juego" type="Node2D" unique_id=1683836692]
-
-[node name="afueras" parent="." unique_id=494332400 instance=ExtResource("1_p6t76")]
-position = Vector2(-151, -95)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1189203379]
 position = Vector2(10, -3)

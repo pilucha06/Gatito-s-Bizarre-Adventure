@@ -4,12 +4,17 @@
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g0d2b"]
 
-[node name="StaticBody2D" type="StaticBody2D" unique_id=1500186266]
+[sub_resource type="CircleShape2D" id="CircleShape2D_s7rl4"]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1370241099]
-texture = ExtResource("1_p45kx")
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1500186266]
 
 [node name="Area2D" type="Area2D" parent="." unique_id=268065612]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1104208254]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1104208254]
 shape = SubResource("CircleShape2D_g0d2b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1834168778]
+shape = SubResource("CircleShape2D_s7rl4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1370241099]
+texture = ExtResource("1_p45kx")
